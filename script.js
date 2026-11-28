@@ -19,5 +19,5 @@ document.getElementById('interest-form').addEventListener('submit', event => {
   const body = encodeURIComponent(`Имя: ${name}\nEmail: ${email}\n\nЗаявка с сайта выставочного проекта.`);
   const hint = document.getElementById('form-hint');
   hint.textContent = 'Откроется почтовая программа для отправки заявки. Для полноценного приёма заявок подключите рабочий адрес организатора.';
-  window.location.href = `mailto:contact@example.com?subject=${subject}&body=${body}`;
+  window.location.href = `mailto:katya.trubach@yandex.ru?subject=${subject}&body=${body}`;
 });
